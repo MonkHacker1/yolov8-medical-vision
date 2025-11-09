@@ -1,5 +1,5 @@
 
-# YOLOv8 Medical Imaging
+# YOLOv8 Medical vision
 
 YOLO is known for its ability to detect objects in an image in a single pass, making it a highly efficient and accurate object detection algorithm.🎯
 
@@ -59,12 +59,12 @@ I used Streamlit to create a user-friendly interface for easy interaction with t
 1. Clone this repository to your local machine:
 
    ```bash
-   git clone https://github.com/sevdaimany/YOLOv8-Medical-Imaging.git
+   git  https://github.com/MonkHacker1/yolov8-medical-vision.git
    ```
 2. Navigate to the project directory:
 
    ```bash
-   cd YOLOv8-Medical-Imaging
+   cd yolov8-medical-vision
    ```
 3. Create a virtual environment (optional but recommended):
 
